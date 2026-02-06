@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace GestionDesDates
 {
+
     public class GDates
     {
         public static int GetDayNumberInYear(int day, int month, int year)
@@ -14,7 +15,7 @@ namespace GestionDesDates
             if (month < 1 || month > 12)
                 throw new ArgumentException("Le mois doit être entre 1 et 12.");
 
-            // Nombre de jours par mois (février sera ajusté)
+            // Nombre de jours par mois 
             int[] daysInMonth =
             {
                 31, 28, 31, 30, 31, 30,
@@ -24,7 +25,7 @@ namespace GestionDesDates
             // Gestion année bissextile
             if (isLeapYear(year))
             {
-                daysInMonth[1] = 29;  // février = index 1
+                daysInMonth[1] = 29;  
             }
 
             // Validation du jour
